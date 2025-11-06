@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Statements</title>
+</head>
+<body>
+    <h1>JavaScript Statements</h1>
+    
+    <p>A JavaScript <b>program</b>  is a list of <b>statements</b> to be executed by 
+    computer.</p>
+
+    <p id="demo"></p>
+
+    <script>
+        let a, b, c; // Statement 1
+        a = 5;       //  Statement 2
+        b = 6;       //  Statement 3 
+        c = a + b;   //  Statement 4
+
+        document.getElementById('demo').innerHTML = " The value of c is " + c
+    </script>
+
+    <p>In HTML, JavaScript statements are executed by the browser.</p>
+
+    <p id="demo2"></p>
+
+    <script>
+        document.getElementById('demo2').innerHTML = "Hello Machine.";
+    </script>
+
+    <p id="demo3"></p>
+
+    <script>
+        let d, e, f; 
+        d = 5;
+        e = 6;
+        f = d + e;
+        
+        document.getElementById("demo3").innerHTML = f;
+    </script>
+
+    <p>Multiple statements on one line are allowed.</p>
+
+    <p id="demo4"></p>
+
+    <script>
+        let g, h, i; 
+        g = 6; h = 6; i = g + h; 
+
+       document.getElementById("demo4").innerHTML = i;
+    </script>
+
+    <p>The best place to break a code line is after an operator or a comma.</p>
+
+    <p id="demo5"></p>
+
+    <script>
+        document.getElementById("demo5").innerHTML = 
+        "Hello again, Machine."
+    </script>
+
+    <p>JavaScript code blocks are written between { and }</p>
+
+    <button type="button" onclick="myFunction()">Click Me!</button>
+
+    <p id="demo6"></p>
+    <p id="demo7"></p>
+
+    <script>
+        function myFunction() {
+            document.getElementById("demo6").innerHTML = "Hello Machine."
+            document.getElementById("demo7").innerHTML = "Do you want to purchase a weapon?"
+        }
+    </script>
+</body>
+</html>

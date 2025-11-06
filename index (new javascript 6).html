@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Comments</title>
+</head>
+<body>
+    <h1 id="myH"></h1>
+    <p  id="myP"></p>
+
+    <script>
+        // Change heading: 
+        document.getElementById("myH").innerHTML = "JavaScript Comments";
+        // Change paragraph: 
+        document.getElementById("myP").innerHTML = "Welcome back, Trainer."
+    </script>
+
+    <p id="demo"></p>
+
+    <script>
+        let a = 5;  // Declare a, give it to the value of 5
+        let b = a + 2;  // Declare a, give it to the value of a + 2
+
+        // Write b to demo: 
+        document.getElementById("demo").innerHTML = b;
+    </script>
+
+    <h1 id="myH2"></h1>
+    <p  id="myP2"></p>
+
+    <script>
+        /*
+        The code below will change
+        the heading with id = myH2
+        and the paragraph with id = myP2
+        */
+    document.getElementById("myH2").innerHTML = "Shall we begin our daily journal?"
+    document.getElementById("myP2").innerHTML = "Y/N"
+    </script>
+
+    <h1 id="myH3"></h1>
+
+    <p id="myP3" style="color: green;"></p>
+
+    <script>
+        //document.getElementById("myH3").innerHTML = "H E L L O"
+        document.getElementById("myP3").innerHTML = "Write down your thoughts about {uma}"
+    </script>
+
+    <h1 id="myH4"></h1>
+    <p id="myP4" style="color: blue ;"></p>
+
+    <script>
+        /*
+        document.getElementById("myH4").innerHTML = "Bakushin bakushin bakushin bakushin bakushin."
+        document.getElementById("myP4").innerHTML = "Goldshin goldshin goldshin goldshin goldshin."
+        */
+       document.getElementById("myP4").innerHTML = "Write down your strategies or advices for {uma}"
+   </script>
+</body>
+</html>

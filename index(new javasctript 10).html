@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Datatypes</title>
+</head>
+<body>
+    <h1>JavaScript Operators</h1>
+    <h2>The typeof Operator</h2>
+    <p>The typeof operator returns the type of a variable or an expression.</p>
+
+    <p id="demo"></p>
+
+    <script>
+        document.getElementById("demo").innerHTML = 
+        typeof "" + "<br>" + 
+        typeof "John" + "<br>" + 
+        typeof "John Doe";
+    </script>
+
+    <p id="demo2"></p>
+
+    <script>
+    ocument.getElementById("demo2").innerHTML = 
+    typeof 0 + "<br>" + 
+    typeof 314 + "<br>" +
+    typeof 3.14 + "<br>" +
+    typeof (3) + "<br>" +
+    typeof (3 + 4);
+    </script>
+
+    <h2>Javacript Strings</h2>
+
+    <p>Strings are written with quotes. You can use single and double quotes:</p>
+
+    <p id="demo3"></p>
+
+    <script>
+    let carName1 = "Volvo XC60";
+    let carName2 = "Volvo XC60";
+
+    document.getElementById("demo3").innerHTML = 
+    carName1 + "<br>" + 
+    carName2;
+
+    </script>
+
+    <p>You can use quotes inside a string, as long as they don't match the quotes
+        surrounding the string: 
+    </p>
+
+    <p id="demo4"></p>
+
+    <script>
+    let answer1 = "It's alright";
+    let answer2 = "He is called 'V1'";
+    let answer3 = 'He is called "V1"';
+
+    document.getElementById("demo4").innerHTML = 
+    answer1 + "<br>" + 
+    answer2 + "<br>" +
+    answer3;
+    </script>
+
+   <p>Numbers can be written with, or without decimals:</p>
+
+   <p id="demo5"></p>
+
+   <script>
+    let x1 = 34.00;
+    let x2 = 34; 
+    let x3 = 3.14;
+
+    document.getElementById("demo5").innerHTML = 
+    x1 + "<br>" + x2 + "<br>" + x3;
+   </script>
+
+   <p>Extra large or extra small numbers can be written with scientific
+    notation: </p>
+
+    <p id="demo6"></p>
+
+    <script>
+    let a = 123e5; 
+    let b = 123e-5;
+
+    document.getElementById("demo6").innerHTML = 
+    a + "<br>" + b;
+    </script>
+
+    <h2>Datatype undefined</h2>
+
+    <p>A variable without a value has the datatype of:</p>
+
+    <p id="demo7"></p>
+
+    <script>
+        let carName; 
+
+        document.getElementById("demo7").innerHTML = typeof carName;
+    </script>
+
+    <p>An empty string has both a legal value and a type:</p>
+
+    <p id="demo8"></p>
+
+    <script>
+        let car = ""; 
+
+        document.getElementById('demo8').innerHTML = 
+        "The value is: " + car + "<br>" + "The type is: " + typeof car;
+    </script>
+</body>
+</html>

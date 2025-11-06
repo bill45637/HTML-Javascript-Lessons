@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Where To</title>
+    <script>
+        function myFunction() {
+  document.getElementById("demo2").innerHTML = "Paragraph changed.";
+}
+    </script>
+</head>
+<body>
+    
+<h2>JavaScript in Body</h2>
+
+<p id="demo"></p>
+
+<script>
+document.getElementById("demo").innerHTML = "My First JavaScript";
+</script>
+
+
+
+<h2>Demo JavaScript in Head</h2>
+
+<p id="demo2">A Paragraph.</p>
+
+<button type="button" onclick="myFunction()">Try it, Machine</button>
+
+
+<h2>Demo Javascript in Body</h2>
+
+<p id="demo3">A Paragraph.</p>
+
+<button type="button" onclick="myFunction()">Try again, Machine</button>
+
+<script>
+    function myFunction() {
+        document.getElementById("demo3").innerHTML= "Paragraph changed.";
+    }
+</script>
+
+<h2>Demo External JavaScript</h2>
+
+<p id='demo4'>A Paragraph.</p>
+
+<button type="button" onclick="myFunction()">Press this button, Machine</button>
+
+<p>This example links to "myScript.js".</p>
+<p>(myFunction is stored in "myScript.js").</p>
+
+<h2>External Javascript</h2>
+
+<p id="demo5">A Paragraph.</p>
+
+<button type="button" onclick="myFunction()">Click this button, Machine</button>
+
+<p>This example uses a full web URL to link to "myScript.js".</p>
+<p>(myFunction is stored in "myScript.js")</p>
+
+<script src="https://www.w3schools.com/js/myScript.js"></script>
+
+<h2>External JavaScript</h2>
+
+<p id="demo6">A Paragraph.</p>
+
+<button type="button" onclick="myFunction()">Try this one, Machine</button>
+
+<p>This example uses a file path to link to "myScript.js".</p>
+<p>(myFunction is stored in "myScript.js")</p>
+
+<script src="/js/myScript.js"></script>
+
+
+</body>
+</html>
